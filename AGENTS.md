@@ -21,6 +21,21 @@
 - 课程模块：`curriculum/module-01-<topic>/`。
 - 会议纪要：`sync/meetings/YYYYMMDD_<主题>.md`（参考 `sync/meetings/TEMPLATE.md`）。
 
+## 每次拉取并整理资料 SOP
+
+当用户要求「拉取仓库并整理资料」时，按以下顺序执行：
+
+1. **拉取并检查增量**：运行 `git pull origin main`，用 `git log` 查看上次整理后的新提交，重点检查 `inbox/yfukang/`、`inbox/zhousichen/`、`inbox/zhangruoyan/` 及其他目录的新增/修改文件。
+2. **公开安全筛查**：第一时间扫描新增内容是否误含 API Key、`.env`、手机号、个人邮箱、学员名单或未脱敏企业数据；一旦发现，**立即提醒用户处理**，不要继续把敏感信息扩散到汇总文档中。
+3. **阅读、去重与分类归档**：
+   - 外部文章、论文、案例、竞品课纲 → 摘要汇总至 `references/README.md`（或 `references/` 下专题文件）。
+   - 课程定位、排期、FAQ → 归入 `docs/`。
+   - 模块大纲、讲稿、练习 → 归入 `curriculum/`。
+   - 可运行代码/示例 → 归入 `demos/`。
+   - 脱敏图片与图表 → 归入 `assets/`。
+4. **保留原始溯源**：不要静默删除协作者上传的内容；整理完毕后将原文件移至 `inbox/_processed/YYYYMMDD/`，并在引用处标明贡献者（`@yfukang` / `@4485-creater` / `@Beriaaaa`）。
+5. **回写状态并推送**：更新 `_上下文.md`、`sync/board.md` 与 `sync/changelog.md`，确认 `git status` 无敏感文件后提交并推送至 `origin/main`。
+
 ## 每次实质改动后
 
 1. 在 `sync/changelog.md` 顶部追加一条简短更新记录（日期、变更内容、相关文件）。
