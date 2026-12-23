@@ -1,0 +1,48 @@
+# macOS / OS
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Office temp lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+.~lock.*
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node.js / frontend
+node_modules/
+dist/
+build/
+.next/
+.vite/
+*.log
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# Local-only private scratch (NEVER push to this public repo)
+local-private/
