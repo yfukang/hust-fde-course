@@ -5,17 +5,20 @@
 
 ---
 
-## 一、不变的技术方法论总纲（5 大核心模块）
+## 一、不变的技术方法论总纲（6 大核心模块）
 
 无论台下学员来自哪个行业，课程底层技术主线始终保持不变：
 
 | 模块 | 主题 | 核心内容 | 参考文档 / 练习入口 |
 | --- | --- | --- | --- |
 | **模块 0** | 思想主线（「道」） | AI 时代工作流重构（「以前怎么干，以后怎么干」）+ 三类事务决策边界框架（个人 × AI / 内部团队 × AI / 工程化系统交付） | [`docs/03-executive-class-1day-design.md`](../docs/03-executive-class-1day-design.md) |
-| **模块 1** | 需求梳理与业务抽象 | 一线 4 维观察（终端习惯/语义编码/交接断层/例外）、渐进式推进（轻量试探 → 沉淀规则）、跨行业 8 问访谈清单 | [`docs/04-fde-methodology-requirements.md`](../docs/04-fde-methodology-requirements.md) |
-| **模块 2** | 组织级上下文与数据底座 | 全景定义（业务数据 + SOP + 公司架构）；实操聚焦脏业务数据治理六项通用实践（单一事实源、分级消歧、单位凭据、缺失值不补零、非结构化只读隔离、证据分离与幂等防重） | [`docs/05-fde-methodology-data-foundation.md`](../docs/05-fde-methodology-data-foundation.md) + [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md) |
-| **模块 3** | AI-Native 架构取舍与交付边界 | 避免过度拼装、架构做减法（单一事实源 + 单一 Agent 动态权限投影 + 受控能力网关）、流程计算型 vs 辅助决策型 Agent、通用内核 + 可配置规则分层 | [`docs/06-fde-methodology-architecture-and-delivery.md`](../docs/06-fde-methodology-architecture-and-delivery.md) |
-| **模块 4** | 开箱即用实操与教纲覆盖 | `SuperInput`（内部/外部双信源 + 预置稳定 Demo + 操作手册）、RAG 与精确检索（如 `grep`）适用边界、AI 安全合规与技术选型评估 | [`docs/03-executive-class-1day-design.md`](../docs/03-executive-class-1day-design.md) |
+| **模块 1** | 需求梳理与业务抽象 | 一线 4 维观察、双轨推进、4 类异构渠道隐性约束、跨行业 8 问访谈清单 | [`docs/04-fde-methodology-requirements.md`](../docs/04-fde-methodology-requirements.md) |
+| **模块 2** | 组织级上下文与数据底座 | 全景定义（业务数据 + SOP + 公司架构）；脏数据治理六项实践 + 5 类确定性计算与规划内核（防重采/供应商分配/L1-L3 利润/关账校验） | [`docs/05-fde-methodology-data-foundation.md`](../docs/05-fde-methodology-data-foundation.md) + [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md) |
+| **模块 3** | AI-Native 架构取舍与交付边界 | 避免过度拼装、架构做减法、受控能力网关、流程计算型 vs 辅助决策型 Agent、通用内核 + 可配置规则分层 | [`docs/06-fde-methodology-architecture-and-delivery.md`](../docs/06-fde-methodology-architecture-and-delivery.md) |
+| **模块 4** | AI 安全、权限与事务风控 | `untrusted` 防注入沙箱、动态 RBAC、四阶段受控写库与幂等回执、「证据先于交易」、终端与缓存安全边界 | [`docs/07-fde-methodology-security-and-risk.md`](../docs/07-fde-methodology-security-and-risk.md) |
+| **模块 5** | Agent 架构收敛与实战优化 | 单 Agent 动态能力投影、工具与界面做减法、模型解耦与延迟锁定、条件直通体验优化、4 项生产性能稳定性细节 | [`docs/08-fde-methodology-agent-optimization.md`](../docs/08-fde-methodology-agent-optimization.md) |
+
+> **开箱即用实操与教纲衔接**：总裁班另配 `SuperInput`（内部/外部双信源 + 预置稳定 Demo + 操作手册）与 RAG / 精确检索（如 `grep`）适用边界讲解，详见 [`docs/03-executive-class-1day-design.md`](../docs/03-executive-class-1day-design.md)。
 
 ---
 
@@ -23,8 +26,8 @@
 
 | 班次 | 时长与受众 | 模块装配顺序 | 详案入口 |
 | --- | --- | --- | --- |
-| **总裁班（技术与实操日）** | **1 天**，企业管理者 / 老板 | 模块 0（0.5–1h）→ 模块 2（组织上下文与数据底座实操关卡）→ 模块 4（`SuperInput` 工具包 + 教纲核心概念）→ 多行业迁移页 | [`docs/03-executive-class-1day-design.md`](../docs/03-executive-class-1day-design.md) |
-| **FDE 实战培训班** | **3 天**，企业中高层骨干 | Day 1：模块 0 + 模块 1 + 分组 → Day 2：模块 2 + 模块 3 + 工作台与辅助决策示范 → Day 2 晚 + Day 3 上午：6h 企业自选痛点实操 → Day 3 下午：汇报复盘 | [`docs/02-course-design-and-pedagogy.md`](../docs/02-course-design-and-pedagogy.md) |
+| **总裁班（技术与实操日）** | **1 天**，企业管理者 / 老板 | 模块 0（0.5–1h）→ 模块 2（组织上下文与数据底座实操关卡）→ 模块 4 安全底线要点 & 模块 5 体验认知 → `SuperInput` 工具包 + 多行业迁移页 | [`docs/03-executive-class-1day-design.md`](../docs/03-executive-class-1day-design.md) |
+| **FDE 实战培训班** | **3 天**，企业中高层骨干 | Day 1：模块 0 + 模块 1 + 分组 → Day 2：模块 2 + 模块 3 + 模块 4/5 工程边界与工作台/辅助决策示范 → Day 2 晚 + Day 3 上午：6h 企业自选痛点实操 → Day 3 下午：汇报复盘 | [`docs/02-course-design-and-pedagogy.md`](../docs/02-course-design-and-pedagogy.md) |
 
 ---
 

@@ -16,6 +16,8 @@
 - 模块一（需求梳理与业务抽象）：[`docs/04-fde-methodology-requirements.md`](04-fde-methodology-requirements.md)
 - 模块二（企业数据底座与脏数据治理）：[`docs/05-fde-methodology-data-foundation.md`](05-fde-methodology-data-foundation.md)
 - 模块三（AI-Native 系统架构取舍与交付边界）：[`docs/06-fde-methodology-architecture-and-delivery.md`](06-fde-methodology-architecture-and-delivery.md)
+- 模块四（AI 安全、权限与事务风控）：[`docs/07-fde-methodology-security-and-risk.md`](07-fde-methodology-security-and-risk.md)
+- 模块五（Agent 架构收敛与实战优化）：[`docs/08-fde-methodology-agent-optimization.md`](08-fde-methodology-agent-optimization.md)
 
 ## 基本信息（3 天 FDE 实战培训班）
 

@@ -6,7 +6,8 @@
 
 ## 2026-12-27
 
-- **发布课程总大纲与多行业切换纲领，全面换皮为通用工业案例**：新增 [`curriculum/00-master-syllabus.md`](../curriculum/00-master-syllabus.md)（5 大不变技术模块 + 4 套可替换行业案例皮肤）及三份通用 FDE 方法论模块（[`04-需求梳理`](../docs/04-fde-methodology-requirements.md)、[`05-数据底座`](../docs/05-fde-methodology-data-foundation.md)、[`06-架构取舍`](../docs/06-fde-methodology-architecture-and-delivery.md)）；将 [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md) 统一切换为钢材建材与工业标准件采购合成示例，并在 `AGENTS.md` 固化保密红线。（by `@yfukang`）
+- **补齐全部工程干货为 5 份产品无关的通用 FDE 方法论模块**：深化 [`04-需求梳理`](../docs/04-fde-methodology-requirements.md)（双轨闭环 + 4 类异构渠道隐性约束）与 [`05-数据底座`](../docs/05-fde-methodology-data-foundation.md)（`0.92` 阈值、折后总价反推校验、10 分钟重叠窗口与 5 类确定性计算规划内核）；新增 [`07-安全与风控`](../docs/07-fde-methodology-security-and-risk.md)（`untrusted` 沙箱、动态 RBAC、四阶段写库时序图、证据分离与终端/缓存安全）与 [`08-Agent优化`](../docs/08-fde-methodology-agent-optimization.md)（单 Agent 动态投影、工具减法、延迟锁定、条件直通与 4 项生产性能细节）；同步更新 `curriculum/00-master-syllabus.md` 与索引文档。（by `@yfukang`）
+- **发布课程总大纲与多行业切换纲领，全面换皮为通用工业案例**：新增 [`curriculum/00-master-syllabus.md`](../curriculum/00-master-syllabus.md)（不变技术模块 + 4 套可替换行业案例皮肤）及通用 FDE 方法论模块（[`04-需求梳理`](../docs/04-fde-methodology-requirements.md)、[`05-数据底座`](../docs/05-fde-methodology-data-foundation.md)、[`06-架构取舍`](../docs/06-fde-methodology-architecture-and-delivery.md)）；将 [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md) 统一切换为钢材建材与工业标准件采购合成示例，并在 `AGENTS.md` 固化保密红线。（by `@yfukang`）
 
 ## 2026-12-26
 
