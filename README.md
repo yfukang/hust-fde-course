@@ -35,7 +35,10 @@
 
 ## 当前状态入口
 
+- **课程总大纲与多行业切换纲领**：[`curriculum/00-master-syllabus.md`](curriculum/00-master-syllabus.md)
 - 课程总览：[`docs/00-course-overview.md`](docs/00-course-overview.md)
+- 通用 FDE 方法论：[`04-需求梳理`](docs/04-fde-methodology-requirements.md) · [`05-数据底座`](docs/05-fde-methodology-data-foundation.md) · [`06-架构取舍`](docs/06-fde-methodology-architecture-and-delivery.md)
+- 合成数据底座练习包：[`demos/data-foundation-lab/`](demos/data-foundation-lab/README.md)
 - 术语与 FAQ：[`docs/01-glossary-and-faq.md`](docs/01-glossary-and-faq.md)
 - 分工看板：[`sync/board.md`](sync/board.md)
 - 协作指南：[`CONTRIBUTING.md`](CONTRIBUTING.md)
