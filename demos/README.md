@@ -25,4 +25,4 @@ demos/
 
 | 目录 | 名称 | 对应模块 | 运行依赖 | 负责人 | 状态 |
 | --- | --- | --- | --- | --- | --- |
-| [`data-foundation-lab/`](data-foundation-lab/) | 数据底座「先挖坑 → 再清洗 → 重验收」零代码练习包（幻流脱敏规则合成） | 总裁班 `Anything is Context` / 数据底座；3 天实战班 Day 2 | 无需安装代码，任意 AI 工具即可运行 | `@yfukang` | 可用 |
+| [`data-foundation-lab/`](data-foundation-lab/) | 数据底座「先直接跑 → 再补口径 → 重验收」零代码练习包（参考 OminiFlow 脱敏规则合成） | 总裁班 `Anything is Context` / 数据底座；3 天实战班 Day 2 | 无需安装代码，任意 AI 工具即可运行 | `@yfukang` | 可用 |

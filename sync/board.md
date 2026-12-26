@@ -20,7 +20,7 @@
 | 邀请两位学妹加入仓库并补全成员表 | `@yfukang` | 进行中 | `[待补充]` | `sync/board.md`（已发邀请，待接受） |
 | 各自上传已搜集的课程参考资料至 `inbox/`，并由 AI 拉取整理 | 全员 | 进行中 | `[待补充]` | `inbox/`、`references/README.md` |
 | 两位学妹确认并同步后续可用时间（避免撞期） | `@4485-creater`、`@Beriaaaa` | 待开始 | 尽快 | 群内同步 |
-| 上传幻流（OminiFlow）脱敏数据底座方法论与脏数据课堂实操包 | `@yfukang` | 已完成 | 2026-12-26 | `docs/04-huanliu-data-foundation-methodology.md`、`demos/data-foundation-lab/` |
+| 上传 OminiFlow（焕流）脱敏数据底座项目实录与合成练习包 | `@yfukang` | 已完成 | 2026-12-26 | `docs/04-huanliu-data-foundation-methodology.md`、`demos/data-foundation-lab/` |
 | 争取本周获取学员行业名单（及按需补充更多脱敏素材） | `@yfukang` | 进行中 | 本周 | `inbox/yfukang/` |
 | 优化“三类事务决策边界框架”正式命名，并调研 3–4 个代表性行业迁移案例 | `@4485-creater`、`@Beriaaaa` | 待开始 | `[待补充]` | `docs/03-executive-class-1day-design.md` |
 | 设计 `SuperInput` 模块（理论 1–2 页 + 预置稳定 Demo + Markdown 现场操作手册 + 提示词 / 每日推送样例） | `@4485-creater` | 待开始 | `[待补充]` | `inbox/zhousichen/` |

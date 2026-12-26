@@ -6,7 +6,8 @@
 
 ## 2026-12-26
 
-- **发布幻流（OminiFlow）讲课方法论与零代码实操包（脱敏版）**：新增 [`docs/04-huanliu-data-foundation-methodology.md`](../docs/04-huanliu-data-foundation-methodology.md)（真实踩坑、架构做减法、六大实战铁律、手写单故事切片与跨行业迁移表）及 [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md)（3 张合成脏表 CSV + 业务访谈口径 + 5 道验收题与精确标准答案）；同步更新 `demos/README.md`、`sync/board.md` 与 `_上下文.md`。（by `@yfukang`）
+- **改写 OminiFlow（焕流）文档为客观平实项目实录**：去除夸张与主观论断措辞，按「实际做了什么 / 当时的思考 / 一线经验」重写 [`docs/04-huanliu-data-foundation-methodology.md`](../docs/04-huanliu-data-foundation-methodology.md)（并补充 `SKU` 定义与 `[待补充]` 留白），同步调整 [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md) 表述语气及 `_上下文.md`。（by `@yfukang`）
+- **发布 OminiFlow（焕流）阶段性实践文档与零代码实操包（脱敏版）**：新增 [`docs/04-huanliu-data-foundation-methodology.md`](../docs/04-huanliu-data-foundation-methodology.md) 与 [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md)（3 张合成脏表 CSV + 业务访谈口径 + 5 道验收题与参考答案）；同步更新 `demos/README.md`、`sync/board.md` 与 `_上下文.md`。（by `@yfukang`）
 
 ## 2026-12-23
 
