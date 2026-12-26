@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-26
+
+- **发布幻流（OminiFlow）讲课方法论与零代码实操包（脱敏版）**：新增 [`docs/04-huanliu-data-foundation-methodology.md`](../docs/04-huanliu-data-foundation-methodology.md)（真实踩坑、架构做减法、六大实战铁律、手写单故事切片与跨行业迁移表）及 [`demos/data-foundation-lab/`](../demos/data-foundation-lab/README.md)（3 张合成脏表 CSV + 业务访谈口径 + 5 道验收题与精确标准答案）；同步更新 `demos/README.md`、`sync/board.md` 与 `_上下文.md`。（by `@yfukang`）
+
 ## 2026-12-23
 
 - **发布双线课程设计、分工看板与首次备课纪要（脱敏版）**：新增 [`docs/03-executive-class-1day-design.md`](../docs/03-executive-class-1day-design.md)（总裁班 1 天实操课）、[`docs/02-course-design-and-pedagogy.md`](../docs/02-course-design-and-pedagogy.md)（3 天 FDE 实战班）与 [`sync/meetings/20261223_总裁班1天实操课备课对齐.md`](meetings/20261223_总裁班1天实操课备课对齐.md)；更新 `docs/00-course-overview.md`、`curriculum/README.md`、`sync/board.md` 与 `_上下文.md`。明确周思晨负责 `SuperInput`、张若妍负责 `Anything is Context`（理论讲全景、实操收口至脏业务数据治理），全员可直接拉取开工。（by `@yfukang`）
